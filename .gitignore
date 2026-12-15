@@ -1,0 +1,16 @@
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+.claude
+
+# Local copy of RePoE game data (third-party, re-downloadable)
+/repoe/
