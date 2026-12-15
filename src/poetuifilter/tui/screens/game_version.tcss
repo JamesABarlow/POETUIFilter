@@ -1,0 +1,7 @@
+
+GameVersionScreen {
+  align: center middle;
+}
+#game-version-picker {
+  width: 40%;
+}
