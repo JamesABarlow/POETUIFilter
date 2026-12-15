@@ -1,0 +1,7 @@
+schema: 1
+name: 'base'
+game: 'poe1'
+game_version: '3.30'
+preset: 'base'
+display_scheme: 'base'
+extensions: []
