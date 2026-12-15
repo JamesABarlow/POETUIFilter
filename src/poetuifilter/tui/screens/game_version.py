@@ -14,7 +14,7 @@ class GameVersionScreen(Screen):
     def compose(self) -> ComposeResult:
         yield Header()
         with Vertical(id="game-version-picker"):
-            yield Label("Which game?")
+            yield Label("Which game?", id="game-version-label")
             yield OptionList(
                 Option("Path of Exile 1", id=Game.POE1),
                 Option("Path of Exile 2", id=Game.POE2),
