@@ -13,12 +13,12 @@ def config_root() -> Path:
     return base / "poetuifilter"
 
 
-def preset_dir(game: Game) -> Path:
+def presets_root(game: Game) -> Path:
     return Path(str(files(poetuifilter).joinpath(game, "presets")))
 
 
-def presets_root(game: Game, preset_name: str) -> Path:
-    return preset_dir(game).joinpath(preset_name)
+def preset_dir(game: Game, preset_name: str) -> Path:
+    return presets_root(game).joinpath(preset_name)
 
 
 def item_data_dir(game: Game) -> Path:

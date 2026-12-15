@@ -13,12 +13,12 @@ def test_config_root_defaults_to_home_config(monkeypatch):
     assert resources.config_root() == Path.home() / ".config/poetuifilter"
 
 
-def test_preset_dir():
-    assert str(resources.preset_dir(Game.POE1)).endswith("poetuifilter/poe1/presets")
-
-
 def test_presets_root():
-    assert str(resources.presets_root(Game.POE1, "test_preset")).endswith(
+    assert str(resources.presets_root(Game.POE1)).endswith("poetuifilter/poe1/presets")
+
+
+def test_preset_dir():
+    assert str(resources.preset_dir(Game.POE1, "test_preset")).endswith(
         "poetuifilter/poe1/presets/test_preset"
     )
 
