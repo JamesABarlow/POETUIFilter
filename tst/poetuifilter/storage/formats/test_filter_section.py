@@ -2,8 +2,9 @@ import pytest
 
 from poetuifilter.filter import Band
 from poetuifilter.poe import Game
-from poetuifilter.storage import filter_section, resources
-from poetuifilter.storage.filter_section import FilterItem
+from poetuifilter.storage import resources
+from poetuifilter.storage.formats import filter_section
+from poetuifilter.storage.formats.filter_section import FilterItem
 
 test_section = {
     "schema": 1,

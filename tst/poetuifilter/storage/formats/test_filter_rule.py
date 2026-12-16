@@ -3,7 +3,7 @@ import pytest
 from poetuifilter.filter import Band
 from poetuifilter.poe import CurrencyClass, Operator, Rarity
 from poetuifilter.rule import Range, RarityCondition
-from poetuifilter.storage.filter_rule import parse_rule
+from poetuifilter.storage.formats.filter_rule import parse_rule
 
 
 def test_basic_rule_parsing():

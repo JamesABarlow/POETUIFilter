@@ -2,7 +2,7 @@ import pytest
 
 from poetuifilter.display import MinimapIcon, PlayEffect
 from poetuifilter.poe import IconColor, IconShape
-from poetuifilter.storage import display
+from poetuifilter.storage.formats import display
 
 
 def test_basic_display():

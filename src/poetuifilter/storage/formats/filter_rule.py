@@ -4,7 +4,7 @@ from typing import get_args
 from poetuifilter.filter import Band
 from poetuifilter.poe import ItemClass, Operator, Rarity
 from poetuifilter.rule import FilterBands, Range, RarityCondition, Rule, RuleMatch
-from poetuifilter.storage import display
+from poetuifilter.storage.formats import display
 
 
 # Adds protection for spelling issues in the rules

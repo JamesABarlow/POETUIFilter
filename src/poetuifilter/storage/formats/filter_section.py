@@ -4,7 +4,7 @@ from pathlib import Path
 from poetuifilter.filter import Band
 from poetuifilter.rule import Rule
 from poetuifilter.storage import files
-from poetuifilter.storage.filter_rule import parse_rule
+from poetuifilter.storage.formats.filter_rule import parse_rule
 
 
 @dataclass(frozen=True)

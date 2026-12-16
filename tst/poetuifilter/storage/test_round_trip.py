@@ -4,8 +4,9 @@ from poetuifilter.display import Display, MinimapIcon, PlayEffect
 from poetuifilter.filter import Band
 from poetuifilter.poe import CurrencyClass, IconColor, IconShape, Operator, Rarity, WeaponClass
 from poetuifilter.rule import Range, RarityCondition, Rule, RuleMatch
-from poetuifilter.storage import files, filter_section
-from poetuifilter.storage.filter_section import FilterItem, SectionData
+from poetuifilter.storage import files
+from poetuifilter.storage.formats import filter_section
+from poetuifilter.storage.formats.filter_section import FilterItem, SectionData
 
 # Every field is set, and to something other than its default, so that a field
 # lost while saving or loading makes the test fail.

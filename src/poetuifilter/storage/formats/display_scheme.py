@@ -2,7 +2,8 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from poetuifilter.display import Display
-from poetuifilter.storage import display, files
+from poetuifilter.storage import files
+from poetuifilter.storage.formats import display
 
 Color = tuple[int, int, int, int]
 file_name = "display_scheme.yaml"
