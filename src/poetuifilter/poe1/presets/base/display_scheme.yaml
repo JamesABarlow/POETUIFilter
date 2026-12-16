@@ -1,0 +1,57 @@
+schema: 1
+colors:
+  background:
+    red: [255, 0, 0, 240]
+    orange: [255, 140, 0, 240]
+    yellow: [255, 255, 0, 240]
+    green: [0, 200, 0, 240]
+    light_blue: [100, 200, 255, 240]
+    blue: [0, 80, 255, 240]
+    purple: [79, 0, 122, 240]
+    pink: [255, 105, 180, 240]
+    brown: [175, 96, 37, 240]
+    white: [237, 233, 222, 230]
+    grey: [128, 128, 128, 240]
+    black: [0, 0, 0, 240]
+  border:
+    red: [255, 0, 0, 255]
+    orange: [255, 140, 0, 255]
+    yellow: [255, 255, 0, 255]
+    green: [0, 200, 0, 255]
+    light_blue: [100, 200, 255, 255]
+    blue: [0, 80, 255, 255]
+    purple: [79, 0, 122, 255]
+    pink: [255, 105, 180, 255]
+    brown: [175, 96, 37, 255]
+    white: [237, 233, 222, 255]
+    grey: [128, 128, 128, 255]
+    black: [0, 0, 0, 255]
+  text:
+    red: [255, 0, 0, 255]
+    orange: [255, 140, 0, 255]
+    yellow: [255, 255, 0, 255]
+    green: [0, 200, 0, 255]
+    light_blue: [100, 200, 255, 255]
+    blue: [0, 80, 255, 255]
+    purple: [79, 0, 122, 255]
+    pink: [255, 105, 180, 255]
+    brown: [175, 96, 37, 255]
+    white: [237, 233, 222, 255]
+    grey: [128, 128, 128, 255]
+    black: [0, 0, 0, 255]
+    # The game's own text colours, used when a block sets none
+    default_normal: [200, 200, 200, 255]
+    default_magic: [136, 136, 255, 255]
+    default_rare: [255, 255, 119, 255]
+    default_unique: [175, 96, 37, 255]
+    default_currency: [170, 158, 130, 255]
+    default_gem: [27, 162, 155, 255]
+    default_divination: [14, 186, 255, 255]
+    default_quest: [74, 230, 58, 255]
+font_size:
+  normal: 36
+sound_alert:
+  major: { id: 6, volume: 300 }
+display_styles:
+  vendor_gear:
+    border_color: "$white"
