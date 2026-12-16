@@ -3,7 +3,7 @@ from typing import get_args
 
 from poetuifilter.filter import Band
 from poetuifilter.poe import ItemClass, Operator, Rarity
-from poetuifilter.rule import FilterBands, Range, RarityCondition, Rule, RuleMatch
+from poetuifilter.rule import Conditions, FilterBands, Range, RarityCondition, Rule
 from poetuifilter.storage.formats import display
 
 
@@ -28,9 +28,9 @@ def parse_rule(raw_rule) -> Rule:
     )
 
 
-def parse_match(raw_match) -> RuleMatch:
-    check_keys(raw_match, RuleMatch)
-    return RuleMatch(
+def parse_match(raw_match) -> Conditions:
+    check_keys(raw_match, Conditions)
+    return Conditions(
         bands=parse_bands(raw_match.get("bands")),
         base_types=raw_match.get("base_types"),
         item_classes=parse_item_classes(raw_match.get("item_classes")),

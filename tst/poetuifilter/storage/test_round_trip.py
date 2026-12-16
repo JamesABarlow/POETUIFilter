@@ -3,7 +3,7 @@ import pytest
 from poetuifilter.display import Display, MinimapIcon, PlayEffect
 from poetuifilter.filter import Band
 from poetuifilter.poe import CurrencyClass, IconColor, IconShape, Operator, Rarity, WeaponClass
-from poetuifilter.rule import Range, RarityCondition, Rule, RuleMatch
+from poetuifilter.rule import Conditions, Range, RarityCondition, Rule
 from poetuifilter.storage import files
 from poetuifilter.storage.formats import filter_section
 from poetuifilter.storage.formats.filter_section import FilterItem, SectionData
@@ -13,7 +13,7 @@ from poetuifilter.storage.formats.filter_section import FilterItem, SectionData
 full_rule = Rule(
     id="full_rule",
     description="Rule with every field set",
-    match=RuleMatch(
+    match=Conditions(
         bands={"int": [Band.S, Band.A], "dex": [Band.B]},
         base_types=["Chaos Orb", "Maelström Staff"],
         item_classes=[CurrencyClass.STACKABLE_CURRENCY, WeaponClass.BOWS],
@@ -40,7 +40,7 @@ full_rule = Rule(
 minimal_rule = Rule(
     id="minimal_rule",
     description="Rule with only the required fields set",
-    match=RuleMatch(),
+    match=Conditions(),
     display=None,
     display_style=None,
 )

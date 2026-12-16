@@ -21,7 +21,7 @@ FilterBands = dict[str, list[Band]]
 
 
 @dataclass(frozen=True)
-class RuleMatch:
+class Conditions:
     bands: FilterBands | None = None
     base_types: list[str] | None = None
     item_classes: list[ItemClass] | None = None
@@ -36,7 +36,7 @@ class RuleMatch:
 class Rule:
     id: str
     description: str
-    match: RuleMatch
+    match: Conditions
     display: Display | None
     display_style: str | None
     include: bool = True
