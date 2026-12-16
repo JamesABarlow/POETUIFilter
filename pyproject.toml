@@ -39,6 +39,7 @@ addopts = "--import-mode=importlib"
 pythonpath = ["tst"]
 asyncio_mode = "auto"
 asyncio_default_fixture_loop_scope = "function"
+markers = ["integration: tests that run several modules together"]
 
 [tool.coverage.run]
 source = ["poetuifilter"]
