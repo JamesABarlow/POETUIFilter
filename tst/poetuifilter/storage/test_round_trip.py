@@ -2,11 +2,12 @@ import pytest
 
 from poetuifilter.display import Display, MinimapIcon, PlayEffect
 from poetuifilter.filter import Band
+from poetuifilter.items import FilterItem
 from poetuifilter.poe import CurrencyClass, IconColor, IconShape, Operator, Rarity, WeaponClass
 from poetuifilter.rule import Conditions, Range, RarityCondition, Rule
 from poetuifilter.storage import files
 from poetuifilter.storage.formats import filter_section
-from poetuifilter.storage.formats.filter_section import FilterItem, SectionData
+from poetuifilter.storage.formats.filter_section import SectionData
 
 # Every field is set, and to something other than its default, so that a field
 # lost while saving or loading makes the test fail.

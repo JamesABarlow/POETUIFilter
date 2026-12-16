@@ -1,16 +1,8 @@
 from dataclasses import dataclass
 from pathlib import Path
 
+from poetuifilter.items import Item
 from poetuifilter.storage import files
-
-
-@dataclass(frozen=True)
-class Item:
-    category: str
-    group: str | None
-    description: str | None
-    implicit: str | None
-    stats: dict[str, str] | None
 
 
 @dataclass(frozen=True)

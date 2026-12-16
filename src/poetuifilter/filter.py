@@ -32,4 +32,4 @@ class Section:
 
 CURRENCY = Section(SectionName.Currency, "currency.yaml")
 
-SECTIONS = [CURRENCY]
+POE1_SECTIONS = [CURRENCY]

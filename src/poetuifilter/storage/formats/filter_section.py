@@ -2,14 +2,10 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from poetuifilter.filter import Band
+from poetuifilter.items import FilterItem
 from poetuifilter.rule import Rule
 from poetuifilter.storage import files
 from poetuifilter.storage.formats.filter_rule import parse_rule
-
-
-@dataclass(frozen=True)
-class FilterItem:
-    band: Band
 
 
 @dataclass(frozen=True)
