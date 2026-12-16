@@ -1,5 +1,5 @@
 from poetuifilter.poe import Game
-from poetuifilter.storage import item_data, loader, resources
+from poetuifilter.storage import item_data, resources
 
 
 def test_load_success_no_stats():
