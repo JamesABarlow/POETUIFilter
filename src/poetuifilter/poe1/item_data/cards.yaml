@@ -1,0 +1,4 @@
+schema: 1
+game_version: '3.30'
+items:
+  House of Mirrors: {category: 'currency'}

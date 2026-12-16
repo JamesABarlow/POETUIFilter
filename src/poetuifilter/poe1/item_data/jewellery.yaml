@@ -1,0 +1,4 @@
+schema: 1
+game_version: '3.30'
+items:
+  Opal Ring: {category: 'rings', implicit: '(15-25)% increased Elemental Damage'}

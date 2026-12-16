@@ -1,0 +1,4 @@
+schema: 1
+game_version: '3.30'
+items:
+  Royal Plate: {category: 'str', group: 'body_armour', stats: {armour: '100-200'}}

@@ -1,0 +1,4 @@
+schema: 1
+game_version: '3.30'
+items:
+  Chaos Orb: {category: 'base', description: "Changes item unpredictably"}
