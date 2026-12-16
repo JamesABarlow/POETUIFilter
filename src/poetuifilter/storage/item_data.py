@@ -3,7 +3,6 @@ from pathlib import Path
 
 from poetuifilter.poe import Game
 from poetuifilter.storage import files
-from poetuifilter.tui.screens import game_version
 
 
 @dataclass(frozen=True)
