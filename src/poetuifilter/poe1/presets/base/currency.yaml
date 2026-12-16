@@ -1,0 +1,19 @@
+schema: 1
+game_version: '3.30'
+items:
+  Chaos Orb: {band: S}
+rules:
+  - id: "currency_s"
+    description: "Currency band S"
+    hide: false
+    match:
+      bands: {all: ["S"]}
+      item_classes: ["Stackable Currency"]
+    display:
+      play_effect: {color: Purple, temp: false}
+      minimap_icon: {size: 1, color: Purple, shape: Circle}
+      text_color: $purple
+      background_color: $white
+      border_color: $purple
+      font_size: $normal
+      sound_alert: $major
