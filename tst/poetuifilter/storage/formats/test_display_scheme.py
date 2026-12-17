@@ -2,11 +2,10 @@ from copy import deepcopy
 
 import pytest
 
-from poetuifilter.display import Display
+from poetuifilter.display import ColorMap, Display, SoundAlert
 from poetuifilter.poe import Game
 from poetuifilter.storage import resources
 from poetuifilter.storage.formats import display_scheme
-from poetuifilter.storage.formats.display_scheme import ColorMap, SoundAlert
 
 test_display_scheme = {
     "schema": 1,
