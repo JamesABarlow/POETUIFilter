@@ -6,7 +6,7 @@ rules:
   - id: "currency_s"
     description: "Currency band S"
     hide: false
-    match:
+    conditions:
       bands: {all: ["S"]}
       item_classes: ["Stackable Currency"]
     display:

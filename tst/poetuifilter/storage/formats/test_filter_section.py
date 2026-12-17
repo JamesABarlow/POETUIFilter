@@ -15,7 +15,7 @@ test_section = {
             "id": "test_id",
             "description": "test_description",
             "hide": False,
-            "match": {
+            "conditions": {
                 "base_types": ["test_base_types"],
             },
         }

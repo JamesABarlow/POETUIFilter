@@ -36,7 +36,7 @@ class Conditions:
 class Rule:
     id: str
     description: str
-    match: Conditions
+    conditions: Conditions
     display: Display | None
     display_style: str | None
     include: bool = True

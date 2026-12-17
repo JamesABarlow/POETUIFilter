@@ -14,7 +14,7 @@ from poetuifilter.storage.formats.filter_section import SectionData
 full_rule = Rule(
     id="full_rule",
     description="Rule with every field set",
-    match=Conditions(
+    conditions=Conditions(
         bands={"int": [Band.S, Band.A], "dex": [Band.B]},
         base_types=["Chaos Orb", "Maelström Staff"],
         item_classes=[CurrencyClass.STACKABLE_CURRENCY, WeaponClass.BOWS],
@@ -40,7 +40,7 @@ full_rule = Rule(
         Rule(
             id="child_rule",
             description="Child that overrides its parent",
-            match=Conditions(item_level=Range(min=86)),
+            conditions=Conditions(item_level=Range(min=86)),
             display=None,
             display_style=None,
             hide=False,
@@ -51,7 +51,7 @@ full_rule = Rule(
 minimal_rule = Rule(
     id="minimal_rule",
     description="Rule with only the required fields set",
-    match=Conditions(),
+    conditions=Conditions(),
     display=None,
     display_style=None,
 )

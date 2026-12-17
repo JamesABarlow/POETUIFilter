@@ -27,24 +27,24 @@ def parse_rule(raw_rule) -> Rule:
         description=raw_rule["description"],
         include=raw_rule.get("include", True),
         hide=raw_rule.get("hide"),
-        match=parse_match(raw_rule["match"]),
+        conditions=parse_conditions(raw_rule["conditions"]),
         display=display.parse(raw_rule.get("display")),
         display_style=raw_rule.get("display_style"),
         child_rules=child_rules,
     )
 
 
-def parse_match(raw_match) -> Conditions:
-    check_keys(raw_match, Conditions)
+def parse_conditions(raw_conditions) -> Conditions:
+    check_keys(raw_conditions, Conditions)
     return Conditions(
-        bands=parse_bands(raw_match.get("bands")),
-        base_types=raw_match.get("base_types"),
-        item_classes=parse_item_classes(raw_match.get("item_classes")),
-        rarity=parse_rarity(raw_match.get("rarity")),
-        item_level=parse_range(raw_match.get("item_level")),
-        sockets=parse_range(raw_match.get("sockets")),
-        linked_sockets=parse_range(raw_match.get("linked_sockets")),
-        stack_size=parse_range(raw_match.get("stack_size")),
+        bands=parse_bands(raw_conditions.get("bands")),
+        base_types=raw_conditions.get("base_types"),
+        item_classes=parse_item_classes(raw_conditions.get("item_classes")),
+        rarity=parse_rarity(raw_conditions.get("rarity")),
+        item_level=parse_range(raw_conditions.get("item_level")),
+        sockets=parse_range(raw_conditions.get("sockets")),
+        linked_sockets=parse_range(raw_conditions.get("linked_sockets")),
+        stack_size=parse_range(raw_conditions.get("stack_size")),
     )
 
 

@@ -18,9 +18,9 @@ class BlockDisplay:
 class Block:
     rule_id: str
     hide: bool
-    match: Conditions
+    conditions: Conditions
     display: BlockDisplay | None
 
     def __post_init__(self):
-        if self.match.bands is not None:
+        if self.conditions.bands is not None:
             raise ValueError(f"Block for {self.rule_id!r} still has bands")
