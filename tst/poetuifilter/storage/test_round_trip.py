@@ -36,6 +36,16 @@ full_rule = Rule(
     display_style="vendor_gear",
     include=False,
     hide=True,
+    child_rules=[
+        Rule(
+            id="child_rule",
+            description="Child that overrides its parent",
+            match=Conditions(item_level=Range(min=86)),
+            display=None,
+            display_style=None,
+            hide=False,
+        ),
+    ],
 )
 
 minimal_rule = Rule(

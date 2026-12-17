@@ -17,14 +17,20 @@ def check_keys(raw, cls):
 
 def parse_rule(raw_rule) -> Rule:
     check_keys(raw_rule, Rule)
+
+    child_rules = None
+    if raw_rule.get("child_rules") is not None:
+        child_rules = [parse_rule(child) for child in raw_rule.get("child_rules")]
+
     return Rule(
         id=raw_rule["id"],
         description=raw_rule["description"],
         include=raw_rule.get("include", True),
-        hide=raw_rule.get("hide", False),
+        hide=raw_rule.get("hide"),
         match=parse_match(raw_rule["match"]),
         display=display.parse(raw_rule.get("display")),
         display_style=raw_rule.get("display_style"),
+        child_rules=child_rules,
     )
 
 

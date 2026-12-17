@@ -17,7 +17,7 @@ def test_basic_rule_parsing():
     assert result.id == "test_id"
     assert result.description == "test_description"
     assert result.include is True
-    assert result.hide is False
+    assert result.hide is None
 
 
 def test_hide():
@@ -158,3 +158,28 @@ def test_invalid_range_key():
 
     with pytest.raises(ValueError, match="min_invalid"):
         parse_rule(test_rule)
+
+
+def test_rule_children():
+    child_rule = {
+        "id": "child_test_id",
+        "description": "test_child_description",
+        "match": {"base_types": ["child_base_type"]},
+    }
+    test_rule = {
+        "id": "test_id",
+        "description": "test_description",
+        "match": {"base_types": ["test_base_type"]},
+        "child_rules": [child_rule],
+    }
+
+    result = parse_rule(test_rule)
+    assert result.id == "test_id"
+    assert result.description == "test_description"
+    assert result.include is True
+    assert result.hide is None
+
+    assert result.child_rules is not None
+    assert result.child_rules[0].id == "child_test_id"
+    assert result.child_rules[0].description == "test_child_description"
+    assert result.child_rules[0].match.base_types == ["child_base_type"]

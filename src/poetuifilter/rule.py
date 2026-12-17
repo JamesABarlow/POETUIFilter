@@ -40,4 +40,5 @@ class Rule:
     display: Display | None
     display_style: str | None
     include: bool = True
-    hide: bool = False
+    hide: bool | None = None
+    child_rules: list[Rule] | None = None
