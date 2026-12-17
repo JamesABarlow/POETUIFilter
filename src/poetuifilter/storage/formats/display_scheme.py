@@ -33,7 +33,7 @@ def parse_colors(raw_colors) -> dict[str, Color]:
 def parse_font_size(raw_font_size) -> dict[str, int]:
     for name, size in raw_font_size.items():
         if not 1 <= size <= 45:
-            raise ValueError(f"Font size for {name!r} is invalid, needs to be 0-45, got {size!r}")
+            raise ValueError(f"Font size for {name!r} is invalid, needs to be 1-45, got {size!r}")
     return raw_font_size
 
 

@@ -81,7 +81,7 @@ def test_invalid_font_size(size):
     raw = deepcopy(test_display_scheme)
     raw["font_size"]["normal"] = size
 
-    with pytest.raises(ValueError, match="Font size for 'normal' is invalid, needs to be 0-45"):
+    with pytest.raises(ValueError, match="Font size for 'normal' is invalid, needs to be 1-45"):
         display_scheme.parse(raw)
 
 
