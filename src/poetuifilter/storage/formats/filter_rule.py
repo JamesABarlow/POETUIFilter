@@ -4,7 +4,7 @@ from typing import get_args
 from poetuifilter.filter import Band
 from poetuifilter.poe import ItemClass, Operator, Rarity
 from poetuifilter.rule import Conditions, FilterBands, Range, RarityCondition, Rule
-from poetuifilter.storage.formats import display
+from poetuifilter.storage.formats import filter_display
 
 
 # Adds protection for spelling issues in the rules
@@ -28,7 +28,7 @@ def parse_rule(raw_rule) -> Rule:
         include=raw_rule.get("include", True),
         hide=raw_rule.get("hide"),
         conditions=parse_conditions(raw_rule["conditions"]),
-        display=display.parse(raw_rule.get("display")),
+        display=filter_display.parse(raw_rule.get("display")),
         display_style=raw_rule.get("display_style"),
         child_rules=child_rules,
     )

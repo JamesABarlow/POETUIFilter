@@ -2,7 +2,7 @@ from pathlib import Path
 
 from poetuifilter.display import Color, ColorMap, Display, DisplayScheme, SoundAlert
 from poetuifilter.storage import files
-from poetuifilter.storage.formats import display
+from poetuifilter.storage.formats import filter_display
 
 file_name = "display_scheme.yaml"
 
@@ -45,7 +45,7 @@ def parse_color(raw_color) -> Color:
 
 
 def parse_display_style(name, raw_display) -> Display:
-    style = display.parse(raw_display)
+    style = filter_display.parse(raw_display)
     if style is None or style == Display():
         raise ValueError(f"Display style {name!r} is empty")
     return style

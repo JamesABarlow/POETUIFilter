@@ -2,13 +2,13 @@ import pytest
 
 from poetuifilter.display import MinimapIcon, PlayEffect
 from poetuifilter.poe import IconColor, IconShape
-from poetuifilter.storage.formats import display
+from poetuifilter.storage.formats import filter_display
 
 
 def test_basic_display():
     raw_display = {"text_color": "$white"}
 
-    result = display.parse(raw_display)
+    result = filter_display.parse(raw_display)
     assert result is not None
     assert result.text_color == "$white"
     assert result.background_color is None
@@ -17,7 +17,7 @@ def test_basic_display():
 
 
 def test_empty_display():
-    assert display.parse(None) is None
+    assert filter_display.parse(None) is None
 
 
 def test_full_display():
@@ -31,7 +31,7 @@ def test_full_display():
         "minimap_icon": {"size": 1, "color": "Purple", "shape": "Circle"},
     }
 
-    result = display.parse(raw_display)
+    result = filter_display.parse(raw_display)
     assert result is not None
     assert result.text_color == "test_text_color"
     assert result.background_color == "test_background_color"
@@ -49,7 +49,7 @@ def test_missing_temp_in_play_effect():
         "play_effect": {"color": "Purple"},
     }
 
-    result = display.parse(raw_display)
+    result = filter_display.parse(raw_display)
     assert result is not None and result.play_effect == PlayEffect(
         color=IconColor.PURPLE, temp=False
     )
@@ -61,35 +61,35 @@ def test_invalid_play_effect_color():
     }
 
     with pytest.raises(ValueError):
-        display.parse(raw_display)
+        filter_display.parse(raw_display)
 
 
 def test_empty_play_effect():
     raw_display = {"play_effect": {}}
     with pytest.raises(KeyError):
-        display.parse(raw_display)
+        filter_display.parse(raw_display)
 
 
 def test_invalid_minimap_color():
     raw_display = {"minimap_icon": {"size": 1, "color": "invalid", "shape": "Circle"}}
     with pytest.raises(ValueError):
-        display.parse(raw_display)
+        filter_display.parse(raw_display)
 
 
 def test_invalid_minimap_shape():
     raw_display = {"minimap_icon": {"size": 1, "color": "Purple", "shape": "invalid"}}
     with pytest.raises(ValueError):
-        display.parse(raw_display)
+        filter_display.parse(raw_display)
 
 
 def test_missing_minimap_size():
     raw_display = {"minimap_icon": {"color": "Purple", "shape": "Circle"}}
 
     with pytest.raises(KeyError):
-        display.parse(raw_display)
+        filter_display.parse(raw_display)
 
 
 def test_empty_minimap_icon():
     raw_display = {"minimap_icon": {}}
     with pytest.raises(KeyError):
-        display.parse(raw_display)
+        filter_display.parse(raw_display)
